@@ -59,8 +59,8 @@ An augmented reality project designed to help users access medicine-related info
 
 ## 🤝 Connect With Me
 
-- 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sahil-preet-singh-maan-664242423/)
-- 🐙 **GitHub:** [@sahilmann062-cyber](https://github.com/sahilmann062-cyber)
+- 💼 **LinkedIn:**(https://www.linkedin.com/in/sahil-preet-singh-maan-664242423/)
+- 🐙 **GitHub:**(https://github.com/sahilmann062-cyber)
 
 ---
 
